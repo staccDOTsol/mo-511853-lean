@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # mo-511853-lean
 
 Standalone zero-import Lean `4.37.1` proof of the exact algebraic two-circle cap and complete negative resolution for `n = 3, 4, 5` of [MathOverflow 511853](https://mathoverflow.net/questions/511853) ([google-deepmind/formal-conjectures#12832](https://github.com/google-deepmind/formal-conjectures/pull/12832)): can points of `S_n` (vertices and diagonal intersections of a regular `n`-gon) form a regular `n`-gon with a different center?
